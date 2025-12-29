@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.sara567" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Android 10+ का Force Dark को रोकता है -->
+        <item name="android:forceDarkAllowed">false</item>
+
+        <!-- पूरा ऐप बैकग्राउंड हमेशा white रखेगा -->
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+</resources>
